@@ -1,7 +1,11 @@
 ===========================================================================
 RELATÓRIO DE AVALIAÇÃO DE DESEMPENHO — MULTINOMIAL NAIVE BAYES
-Dataset: BBC News (445 amostras de teste)
+Dataset: BBC News (Treino: 1780 amostras | Teste: 445 amostras)
 ===========================================================================
+
+Acurácia no Treino   : 98.93% (1761/1780 acertos | 19 erros)
+Acurácia no Teste    : 98.43% (438/445 acertos | 7 erros)
+Gap de Generalização : 0.51 p.p.
 
                precision    recall  f1-score   support
 
