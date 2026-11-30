@@ -26,7 +26,7 @@ $$P(w_i \mid C_k) = \frac{N_{k,i} + \alpha}{N_k + \alpha \cdot |V|}$$
 com $\alpha = 1.0$.
 
 ### Desempenho do Modelo
-- **Acurácia Global:** ~98.4% no conjunto de teste estratificado (80/20).
+- **Acurácia Global:** ~97,2% no conjunto de teste estratificado (80/20) sobre a base deduplicada (99,1% no treino; gap de 1,94 p.p.).
 - **Pipeline:** `CountVectorizer` com união léxica de stopwords (NLTK + Scikit-Learn + termos editoriais) e estimador `MultinomialNB`.
 - **Serialização:** Pipeline completo exportado de forma imutável em `models/bbc_multinomial_pipeline.joblib`.
 
@@ -47,7 +47,7 @@ bayes-bbc-prediction/
 │   └── main.py                    # Servidor ASGI FastAPI e montagem estatica
 ├── data/
 │   ├── base.py                    # Script de ingestao e persistencia do dataset
-│   └── raw/bbc-text.csv           # Corpus de 2.225 artigos rotulados
+│   └── raw/bbc-text.csv           # Corpus bruto (2.225 registros; 2.124 unicos apos deduplicacao)
 ├── models/
 │   └── bbc_multinomial_pipeline.joblib # Modelo treinado pronto para producao
 ├── reports/
